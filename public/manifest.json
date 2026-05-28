@@ -1,0 +1,23 @@
+{
+  "name": "Savice - Premium Tennis Courts & Coaching",
+  "short_name": "Savice",
+  "description": "Book premium tennis courts, train with world-class coaches, and track your performance",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0F1E",
+  "theme_color": "#D8FB4C",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["sports", "fitness", "lifestyle"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/",
+  "prefer_related_applications": false
+}
