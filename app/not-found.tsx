@@ -1,18 +1,8 @@
 "use client";
 
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
-
-export const metadata: Metadata = {
-  title: "404 - Page Not Found",
-  description: "The page you're looking for doesn't exist. Return to Savice homepage to book courts and find coaches.",
-  robots: {
-    index: false,
-    follow: true,
-  },
-};
 
 export default function NotFound() {
   return (
@@ -55,9 +45,9 @@ export default function NotFound() {
             </h1>
             
             <div className="flex flex-col gap-3">
-              <h2 className="text-3xl md:text-5xl font-semibold text-white">
+              <h1 className="text-3xl md:text-5xl font-semibold text-white">
                 Game. Set. <span className="text-accent">Lost.</span>
-              </h2>
+              </h1>
               <p className="text-base md:text-lg text-white/80 font-medium max-w-md">
                 Looks like this page went out of bounds. Let&apos;s get you back on the court.
               </p>
@@ -84,15 +74,6 @@ export default function NotFound() {
                 </Link>
               </motion.div>
             </div>
-          </motion.div>
-
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1, delay: 0.8 }}
-            className="absolute bottom-8 left-1/2 -translate-x-1/2"
-          >
-            <p className="text-white/50 text-sm">Error Code: 404 - Page Not Found</p>
           </motion.div>
         </div>
       </div>
